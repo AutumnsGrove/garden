@@ -1,0 +1,29 @@
+# `docker compose up -d` from this folder. Host networking, so the container's 127.0.0.1 is the box's:
+# the loopback rule stays true and `tailscale serve` is the only way in. No ports, no build.
+name: garden
+
+services:
+  garden:
+    # Pinned by digest in .env by the update watcher.
+    image: ${GARDEN_IMAGE:?GARDEN_IMAGE is not set; see docs/INSTALL.md}
+    container_name: garden
+    network_mode: host
+    user: "${GARDEN_UID:-1000}:${GARDEN_GID:-1000}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m,mode=1777
+    environment:
+      GARDEN_ADDR: 127.0.0.1:8907
+      GARDEN_ALLOWED_HOSTS: ${GARDEN_ALLOWED_HOSTS:-}
+      GARDEN_FRAME_ORIGINS: ${GARDEN_FRAME_ORIGINS:-}
+    volumes:
+      - ./data:/data
+      - ./update-signal:/update-signal
+    stop_grace_period: 30s
+    restart: unless-stopped
+    # House sheet 2.17. A guess until measured on the box.
+    mem_limit: 128m
+    memswap_limit: 192m

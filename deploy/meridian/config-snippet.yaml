@@ -1,0 +1,18 @@
+# Add under `services:` in ~/Meridian/config.yaml. The probe uses localhost, the link the tailnet name.
+  - id: garden
+    name: Garden
+    section: everyday
+    icon: sprout
+    description: a garden and a terrarium pet
+    url: https://<box>.<tailnet>.ts.net:8907
+    probes:
+      health:
+        kind: http_json
+        url: http://localhost:8907/healthz
+        path: status
+        equals: ok
+      vitals:
+        - {kind: json_field, label: build, url: "http://localhost:8907/healthz", path: version}
+    control:
+      target: garden
+      actions: [restart, stop, start, update]
