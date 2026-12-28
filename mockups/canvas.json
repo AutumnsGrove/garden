@@ -1,0 +1,263 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-28T05:00:00Z"
+ },
+ "title": "Garden mockups",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tank by day",
+   "is_interactive": true
+  },
+  "phone-tank-night.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tank by night",
+   "is_interactive": true
+  },
+  "phone-patch.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Patch by day",
+   "is_interactive": true
+  },
+  "phone-patch-night.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Patch by night",
+   "is_interactive": true
+  },
+  "phone-menu.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Menu",
+   "is_interactive": true
+  },
+  "laptop-tank.dc.html": {
+   "x": 0,
+   "y": 1204,
+   "w": 1280,
+   "h": 800,
+   "title": "Laptop, tank",
+   "is_interactive": true
+  },
+  "laptop-patch-night.dc.html": {
+   "x": 1360,
+   "y": 1204,
+   "w": 1280,
+   "h": 800,
+   "title": "Laptop, patch at night",
+   "is_interactive": true
+  },
+  "square-patch.dc.html": {
+   "x": 2720,
+   "y": 1204,
+   "w": 800,
+   "h": 800,
+   "title": "Square screen",
+   "is_interactive": true
+  },
+  "tablet-tank-night.dc.html": {
+   "x": 3600,
+   "y": 1204,
+   "w": 1024,
+   "h": 1366,
+   "title": "Tall tablet, night",
+   "is_interactive": true
+  },
+  "phone-arrange.dc.html": {
+   "x": 0,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "Arrange",
+   "is_interactive": true
+  },
+  "phone-arrange-selected.dc.html": {
+   "x": 470,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "A piece picked up",
+   "is_interactive": true
+  },
+  "phone-trim.dc.html": {
+   "x": 940,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "Trim",
+   "is_interactive": true
+  },
+  "phone-creature.dc.html": {
+   "x": 1410,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "A creature",
+   "is_interactive": true
+  },
+  "phone-find.dc.html": {
+   "x": 1880,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "A find",
+   "is_interactive": true
+  },
+  "phone-visitor.dc.html": {
+   "x": 2350,
+   "y": 2930,
+   "w": 390,
+   "h": 844,
+   "title": "Someone new",
+   "is_interactive": true
+  },
+  "laptop-arrange.dc.html": {
+   "x": 2820,
+   "y": 2930,
+   "w": 1280,
+   "h": 800,
+   "title": "Laptop, arranging",
+   "is_interactive": true
+  },
+  "phone-recipes.dc.html": {
+   "x": 0,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Recipes",
+   "is_interactive": true
+  },
+  "phone-try.dc.html": {
+   "x": 470,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Try things",
+   "is_interactive": true
+  },
+  "phone-try-full.dc.html": {
+   "x": 940,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Three in",
+   "is_interactive": true
+  },
+  "phone-try-nothing.dc.html": {
+   "x": 1410,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Nothing yet",
+   "is_interactive": true
+  },
+  "phone-made.dc.html": {
+   "x": 1880,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Made something",
+   "is_interactive": true
+  },
+  "phone-book.dc.html": {
+   "x": 2350,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Who has visited",
+   "is_interactive": true
+  },
+  "phone-settings.dc.html": {
+   "x": 2820,
+   "y": 4134,
+   "w": 390,
+   "h": 844,
+   "title": "Settings",
+   "is_interactive": true
+  },
+  "laptop-make.dc.html": {
+   "x": 3290,
+   "y": 4134,
+   "w": 1280,
+   "h": 800,
+   "title": "Laptop, making",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "phone-tank-night.dc.html",
+  "phone-patch.dc.html",
+  "phone-patch-night.dc.html",
+  "phone-menu.dc.html",
+  "laptop-tank.dc.html",
+  "laptop-patch-night.dc.html",
+  "square-patch.dc.html",
+  "tablet-tank-night.dc.html",
+  "phone-arrange.dc.html",
+  "phone-arrange-selected.dc.html",
+  "phone-trim.dc.html",
+  "phone-creature.dc.html",
+  "phone-find.dc.html",
+  "phone-visitor.dc.html",
+  "laptop-arrange.dc.html",
+  "phone-recipes.dc.html",
+  "phone-try.dc.html",
+  "phone-try-full.dc.html",
+  "phone-try-nothing.dc.html",
+  "phone-made.dc.html",
+  "phone-book.dc.html",
+  "phone-settings.dc.html",
+  "laptop-make.dc.html"
+ ],
+ "notes": {
+  "n0": {
+   "x": 0,
+   "y": -240,
+   "text": "Watching",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "n1": {
+   "x": 0,
+   "y": 964,
+   "text": "Any shape of screen",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "n2": {
+   "x": 0,
+   "y": 2690,
+   "text": "Arranging and looking after",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "n3": {
+   "x": 0,
+   "y": 3894,
+   "text": "Making and collecting",
+   "kind": "title1",
+   "maxW": 1800
+  }
+ },
+ "designSystems": []
+}
