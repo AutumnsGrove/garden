@@ -1,6 +1,6 @@
 # Notes for agents
 
-`garden`: A little garden and a terrarium pet to look after. The house standard is `homelab/docs/project-start.md`; this file adds what is
+`oasis`: A little garden and a terrarium pet to look after. The house standard is `homelab/docs/project-start.md`; this file adds what is
 specific here and wins over `AGENTS.md` if they disagree.
 
 ## Start here, in this order

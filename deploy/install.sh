@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Install Garden on the box. Idempotent. It builds nothing and does not expose the tailnet.
+# Install Oasis on the box. Idempotent. It builds nothing and does not expose the tailnet.
 #
-#   cd ~/Garden && sudo deploy/install.sh
+#   cd ~/Oasis && sudo deploy/install.sh
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -18,26 +18,26 @@ owner="${SUDO_USER:-}"
 
 if [ ! -f "$ENV_FILE" ]; then
 	install -m 600 "$ROOT/.env.example" "$ENV_FILE"
-	sed -i "s/^GARDEN_UID=.*/GARDEN_UID=$(id -u "$owner")/; s/^GARDEN_GID=.*/GARDEN_GID=$(id -g "$owner")/" "$ENV_FILE"
+	sed -i "s/^OASIS_UID=.*/OASIS_UID=$(id -u "$owner")/; s/^OASIS_GID=.*/OASIS_GID=$(id -g "$owner")/" "$ENV_FILE"
 	log "created .env"
 fi
 chown "$owner" "$ENV_FILE"
 chmod 600 "$ENV_FILE"
-grep -q '^GARDEN_ALLOWED_HOSTS=.\+' "$ENV_FILE" || die "set GARDEN_ALLOWED_HOSTS in .env, then run this again"
+grep -q '^OASIS_ALLOWED_HOSTS=.\+' "$ENV_FILE" || die "set OASIS_ALLOWED_HOSTS in .env, then run this again"
 
 install -d -m 700 -o "$owner" "$ROOT/data"
 install -d -m 755 -o "$owner" "$ROOT/update-signal"
 
 if ss -ltn "sport = :8907" 2>/dev/null | grep -q LISTEN; then
-	[ -n "$(docker ps --filter name=^garden$ -q)" ] || die "port 8907 is already in use"
+	[ -n "$(docker ps --filter name=^oasis$ -q)" ] || die "port 8907 is already in use"
 fi
 
-for unit in garden-update.path garden-update.service garden-tick.service garden-tick.timer; do
+for unit in oasis-update.path oasis-update.service oasis-tick.service oasis-tick.timer; do
 	sed "s|@INSTALL_DIR@|$ROOT|g; s|@USER@|$owner|g" "$ROOT/deploy/watcher/$unit" >"/etc/systemd/system/$unit"
 	chmod 644 "/etc/systemd/system/$unit"
 done
 systemctl daemon-reload
-systemctl enable --now garden-update.path garden-tick.timer >/dev/null
+systemctl enable --now oasis-update.path oasis-tick.timer >/dev/null
 
 cd "$ROOT"
 docker compose pull

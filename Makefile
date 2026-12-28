@@ -4,7 +4,7 @@ STATICCHECK := go run honnef.co/go/tools/cmd/staticcheck@v0.8.2
 GOVULNCHECK := go run golang.org/x/vuln/cmd/govulncheck@v1.9.0
 EMBED       := internal/webui/dist
 VERSION     ?= r$(shell git rev-list --count HEAD).$(shell git rev-parse --short HEAD)
-LDFLAGS     := -s -w -X github.com/AutumnsGrove/garden/internal/version.Version=$(VERSION)
+LDFLAGS     := -s -w -X github.com/AutumnsGrove/oasis/internal/version.Version=$(VERSION)
 
 .PHONY: check check-fast fmt fmt-check vet lint test vuln web web-check guard watcher-test build docker clean
 
@@ -48,10 +48,10 @@ watcher-test:
 	bash deploy/watcher/test.sh
 
 build: web
-	CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags "$(LDFLAGS)" -o bin/garden ./cmd/garden
+	CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags "$(LDFLAGS)" -o bin/oasis ./cmd/oasis
 
 docker:
-	docker build --build-arg VERSION=$(VERSION) -t garden:dev .
+	docker build --build-arg VERSION=$(VERSION) -t oasis:dev .
 
 clean:
 	rm -rf bin web/build

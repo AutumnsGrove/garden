@@ -22,21 +22,21 @@ ARG TARGETARCH=arm64
 ARG VERSION=dev
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build \
       -trimpath -buildvcs=false \
-      -ldflags "-s -w -X github.com/AutumnsGrove/garden/internal/version.Version=${VERSION}" \
-      -o /out/garden ./cmd/garden
+      -ldflags "-s -w -X github.com/AutumnsGrove/oasis/internal/version.Version=${VERSION}" \
+      -o /out/oasis ./cmd/oasis
 
 FROM gcr.io/distroless/static-debian12:nonroot
 ARG VERSION=dev
-LABEL org.opencontainers.image.title="Garden" \
+LABEL org.opencontainers.image.title="Oasis" \
       org.opencontainers.image.description="A little garden and a terrarium pet to look after." \
       org.opencontainers.image.version="${VERSION}" \
-      org.opencontainers.image.source="https://github.com/AutumnsGrove/garden"
-COPY --from=build /out/garden /garden
+      org.opencontainers.image.source="https://github.com/AutumnsGrove/oasis"
+COPY --from=build /out/oasis /oasis
 COPY --from=build --chown=nonroot:nonroot /out/data /data
-ENV GARDEN_DATA_DIR=/data GARDEN_UPDATE_DIR=/update-signal
+ENV OASIS_DATA_DIR=/data OASIS_UPDATE_DIR=/update-signal
 # Loopback only; `tailscale serve` on the host is the way in.
 EXPOSE 8907
 USER nonroot:nonroot
-HEALTHCHECK --interval=10s --timeout=5s --start-period=5s CMD ["/garden", "healthcheck"]
-ENTRYPOINT ["/garden"]
+HEALTHCHECK --interval=10s --timeout=5s --start-period=5s CMD ["/oasis", "healthcheck"]
+ENTRYPOINT ["/oasis"]
 CMD ["serve"]

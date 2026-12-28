@@ -10,3 +10,4 @@ Appended, never edited.
 6. 2026-12-28: each scene keeps a square in the middle fully visible on every screen shape.
 7. 2026-12-28: collecting and crafting, with both a recipe book and experimenting.
 8. 2026-12-28: nothing dies or is lost through absence. No coins, shop or countdowns.
+9. 2026-12-28: renamed Garden to Oasis. The common noun "garden" for the scene itself stays.

@@ -1,4 +1,4 @@
-module github.com/AutumnsGrove/garden
+module github.com/AutumnsGrove/oasis
 
 go 1.27.5
 

@@ -1,5 +1,5 @@
 [Unit]
-Description=Garden update watcher heartbeat (one-shot)
+Description=Oasis update watcher heartbeat (one-shot)
 After=network-online.target
 StartLimitIntervalSec=0
 
