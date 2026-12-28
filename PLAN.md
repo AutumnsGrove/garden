@@ -26,7 +26,7 @@
 - Licence: MIT
 
 ## What it is
-A cozy scene you arrange and can leave up on screen. It is its own app and also lives in the desktop,
+A cozy scene you arrange and can leave up on screen. It is its own app and also lives in Atrium,
 which frames it (and can later show it on a live tile). Original art. Arranging is the main thing.
 
 - **Two places, one collection:** a glass tank and an open patch.
@@ -63,5 +63,5 @@ or scenery; nothing is stretched or cut off.
 ## Open
 - On a phone the whole square is small under a lot of sky. Zoom in and swipe sideways instead?
 - Night may be too dark for a screen left up.
-- How the desktop shows it: framed app, live tile, or a background.
+- How Atrium shows it: framed app, live tile, or a background.
 - How often finds and new creatures arrive.

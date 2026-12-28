@@ -16,7 +16,7 @@ features are not built yet: see [PLAN.md](PLAN.md).
 | `OASIS_DATA_DIR` | `data` | database and snapshots |
 | `OASIS_UPDATE_DIR` | `update-signal` | the update handshake |
 | `OASIS_ALLOWED_HOSTS` | none | names accepted besides loopback |
-| `OASIS_FRAME_ORIGINS` | none | who may frame it, such as the desktop |
+| `OASIS_FRAME_ORIGINS` | none | who may frame it, such as Atrium |
 
 ## Layout
 | Path | What |
