@@ -1,9 +1,9 @@
 # Plan
 
 ## Intake
-- Name: Garden
+- Name: Oasis
 - One sentence: A cozy garden and terrarium you arrange, with small creatures living in it.
-- Homelab doc: homelab/docs/garden.md
+- Homelab doc: homelab/docs/oasis.md
 - Port: 8907 (reserved 2026-12-28)
 - Backend: Go
 - Frontend: SvelteKit

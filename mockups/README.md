@@ -1,6 +1,6 @@
 # Mockups
 
-The UI spec, drawn 2026-12-28: each frame becomes a named Playwright state. Garden has its own
+The UI spec, drawn 2026-12-28: each frame becomes a named Playwright state. Oasis has its own
 look, because it is a game. The art is original.
 
 The files are Design canvas sources and need the canvas to render:

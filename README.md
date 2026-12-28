@@ -1,4 +1,4 @@
-# Garden
+# Oasis
 
 A little garden and a terrarium pet to look after.
 
@@ -7,16 +7,16 @@ features are not built yet: see [PLAN.md](PLAN.md).
 
 ## Run it
     make build
-    ./bin/garden            # http://127.0.0.1:8907
+    ./bin/oasis            # http://127.0.0.1:8907
 
 ## Settings
 | Variable | Default | What |
 |---|---|---|
-| `GARDEN_ADDR` | `127.0.0.1:8907` | loopback only |
-| `GARDEN_DATA_DIR` | `data` | database and snapshots |
-| `GARDEN_UPDATE_DIR` | `update-signal` | the update handshake |
-| `GARDEN_ALLOWED_HOSTS` | none | names accepted besides loopback |
-| `GARDEN_FRAME_ORIGINS` | none | who may frame it, such as the desktop |
+| `OASIS_ADDR` | `127.0.0.1:8907` | loopback only |
+| `OASIS_DATA_DIR` | `data` | database and snapshots |
+| `OASIS_UPDATE_DIR` | `update-signal` | the update handshake |
+| `OASIS_ALLOWED_HOSTS` | none | names accepted besides loopback |
+| `OASIS_FRAME_ORIGINS` | none | who may frame it, such as the desktop |
 
 ## Layout
 | Path | What |

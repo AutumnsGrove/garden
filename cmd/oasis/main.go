@@ -1,4 +1,4 @@
-// Command garden serves Garden. "serve" runs it, "healthcheck" asks a running one whether it is up
+// Command oasis serves Oasis. "serve" runs it, "healthcheck" asks a running one whether it is up
 // (a distroless image has no curl), "snapshot" copies the database before an update and "doctor"
 // checks the install.
 package main
@@ -17,12 +17,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/AutumnsGrove/garden/internal/config"
-	"github.com/AutumnsGrove/garden/internal/server"
-	"github.com/AutumnsGrove/garden/internal/store"
-	"github.com/AutumnsGrove/garden/internal/update"
-	"github.com/AutumnsGrove/garden/internal/version"
-	"github.com/AutumnsGrove/garden/internal/webui"
+	"github.com/AutumnsGrove/oasis/internal/config"
+	"github.com/AutumnsGrove/oasis/internal/server"
+	"github.com/AutumnsGrove/oasis/internal/store"
+	"github.com/AutumnsGrove/oasis/internal/update"
+	"github.com/AutumnsGrove/oasis/internal/version"
+	"github.com/AutumnsGrove/oasis/internal/webui"
 )
 
 func main() {
@@ -30,7 +30,7 @@ func main() {
 	err := run(ctx, os.Args[1:], os.Getenv, os.Stdout)
 	stop()
 	if err != nil {
-		slog.Error("garden", "err", err)
+		slog.Error("oasis", "err", err)
 		os.Exit(1)
 	}
 }

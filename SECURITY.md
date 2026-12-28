@@ -4,4 +4,4 @@ Report privately through GitHub's private vulnerability reporting, or to the own
 
 There are no accounts: the service listens on loopback and `tailscale serve` is the way in. It
 refuses unknown `Host` names and state-changing requests from another origin, and nothing may frame
-it unless an origin is listed in `GARDEN_FRAME_ORIGINS`.
+it unless an origin is listed in `OASIS_FRAME_ORIGINS`.

@@ -28,7 +28,7 @@
 </script>
 
 <main>
-  <h1>Garden</h1>
+  <h1>Oasis</h1>
   <p>A little garden and a terrarium pet to look after.</p>
   <p>Nothing to do here yet.</p>
 

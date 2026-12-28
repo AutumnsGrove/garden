@@ -60,4 +60,4 @@ formatters:
     - gofumpt
   settings:
     gofumpt:
-      module-path: github.com/AutumnsGrove/garden
+      module-path: github.com/AutumnsGrove/oasis

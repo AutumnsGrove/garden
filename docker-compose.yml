@@ -1,14 +1,14 @@
 # `docker compose up -d` from this folder. Host networking, so the container's 127.0.0.1 is the box's:
 # the loopback rule stays true and `tailscale serve` is the only way in. No ports, no build.
-name: garden
+name: oasis
 
 services:
-  garden:
+  oasis:
     # Pinned by digest in .env by the update watcher.
-    image: ${GARDEN_IMAGE:?GARDEN_IMAGE is not set; see docs/INSTALL.md}
-    container_name: garden
+    image: ${OASIS_IMAGE:?OASIS_IMAGE is not set; see docs/INSTALL.md}
+    container_name: oasis
     network_mode: host
-    user: "${GARDEN_UID:-1000}:${GARDEN_GID:-1000}"
+    user: "${OASIS_UID:-1000}:${OASIS_GID:-1000}"
     read_only: true
     cap_drop: [ALL]
     security_opt:
@@ -16,9 +16,9 @@ services:
     tmpfs:
       - /tmp:rw,noexec,nosuid,size=16m,mode=1777
     environment:
-      GARDEN_ADDR: 127.0.0.1:8907
-      GARDEN_ALLOWED_HOSTS: ${GARDEN_ALLOWED_HOSTS:-}
-      GARDEN_FRAME_ORIGINS: ${GARDEN_FRAME_ORIGINS:-}
+      OASIS_ADDR: 127.0.0.1:8907
+      OASIS_ALLOWED_HOSTS: ${OASIS_ALLOWED_HOSTS:-}
+      OASIS_FRAME_ORIGINS: ${OASIS_FRAME_ORIGINS:-}
     volumes:
       - ./data:/data
       - ./update-signal:/update-signal

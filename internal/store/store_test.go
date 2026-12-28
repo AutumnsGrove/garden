@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/AutumnsGrove/garden/internal/store"
+	"github.com/AutumnsGrove/oasis/internal/store"
 )
 
 func TestOpenSnapshotRestore(t *testing.T) {
